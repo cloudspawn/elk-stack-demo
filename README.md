@@ -2,10 +2,24 @@
 
 Local ELK stack (Elasticsearch + Logstash + Kibana) running with Docker Compose, fed by a Python script that emits fake API logs as JSON. Learning exercise to understand log aggregation and observability.
 
-The point of this repo is **not** to build a production observability platform, but to walk through every concept involved in a log aggregation pipeline: ingestion, parsing, indexing, querying, visualization.
+The point of this repo is **not** to build a production observability platform, but to walk through every concept involved in a log aggregation pipeline: ingestion, parsing, indexing, querying, visualization. every concept involved in a log aggregation pipeline: ingestion, parsing, indexing, querying, visualization.
 
 ---
 
+## Demo
+
+The full stack running locally:
+
+![Stack running](screenshots/docker-compose-ps.png)
+
+Filtering server errors in Kibana Discover (`status_code: 500`):
+
+![Kibana Discover with filter](screenshots/kibana-discover-500.png)
+
+The 3 errors out of 200 logs match the ~2% rate configured in `generate_logs.py`.
+
+
+---
 ## 1. Run it
 
 Requires Docker (Docker Desktop on Mac/Windows, native engine on Linux). The Python part has zero external dependencies — only the standard library — so no venv needed strictly speaking.
