@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local env
+.env
+.env.local
+.envrc
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# ELK-specific: logs are generated locally, no point versioning them
+logs/
+*.log
+
+# Docker volumes if mapped locally
+data/
